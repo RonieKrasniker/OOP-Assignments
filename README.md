@@ -6,6 +6,23 @@ In a real parking facility, many independent components care about what happens 
 
 The **Observer Pattern** solves exactly this. `ParkingLot` becomes the **Subject**: it knows only that *some* listeners want to be notified, and it broadcasts events as they happen. Each interested component implements a common listener interface and **subscribes**. Neither side depends on the other's concrete type.
 
+## Getting Started
+### Requirements
+- **Java 27** (JDK). Check with `java --version`. 
+- **Apache Ant**. Check with `ant -version`. 
+
+### Get the code
+```bash
+git clone -b assignment5 https://github.com/RonieKrasniker/OOP-Assignments.git
+cd OOP-Assignments
+```
+`-b assignment5` checks out this assignment's branch.
+
+### What you may change
+- Write all your code in the `src/` folder.
+- **Do not change anything outside `src/`.** This includes `build.xml`, the `checkstyle/`, `lib/` and `test/` folders.
+
+
 ## Part 1: The Listener Interface
 
 Define an interface `ParkingLotListener` with the following callbacks. You **must** use these exact names and signatures so the automated tests can register their own listener and verify your events:
